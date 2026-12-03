@@ -797,9 +797,9 @@
 		}
 	],
 	"houseAdPercentChance": 100,
-	"specialItemsTag": "Nov26",
+	"specialItemsTag": "Dec26",
 	"featuredSocialMedia": "Twitch",
-	"premFeatured": "premFeatOne",
+	"premFeatured": "premFeatTwo",
 	"smHouseAds": [
 		{
 			"ad": "badEgg",
@@ -808,7 +808,7 @@
 	],
 	"shellLogo": [
 		{
-			"active": false,
+			"active": true,
 			"label": "Christmas",
 			"imageExt": ".svg",
 			"id": "lpn8kxv40",

@@ -1,9 +1,9 @@
 [
 	{
-		"content": "This update is looking TASTY!",
-		"imageExt": ".png",
-		"id": "news_mw136y6z0",
-		"elId": "atDosR",
+		"content": "Happy Holidays, and Merry Meltdown!",
+		"imageExt": ".jpg",
+		"id": "news_mx7xu0y80",
+		"elId": "wVvBSs",
 		"active": true,
 		"linksToChangeLog": "1"
 	},
@@ -12,14 +12,14 @@
 		"imageExt": ".png",
 		"active": true,
 		"id": "news_mcmf9ivm1",
-		"elId": "8WJBbz",
+		"elId": "s78brS",
 		"link": "https://kartbros.io/?utm_source=ssnewsfeed&utm_medium=referral"
 	},
 	{
 		"content": "🏈 Footballbros.io - Go Long!",
 		"imageExt": ".png",
 		"id": "news_mcmf9ivm2",
-		"elId": "jIJsr3",
+		"elId": "nM8cBR",
 		"link": "https://footballbros.io/?utm_source=ssnewsfeed&utm_medium=referral",
 		"active": true
 	},
@@ -27,7 +27,7 @@
 		"content": "🤼 Get ready to rumble! Check out WrestleBros.io and beat up your bros! 🏆",
 		"imageExt": ".png",
 		"id": "news_m4ukw0jq5",
-		"elId": "vHDgeu",
+		"elId": "VY3YxH",
 		"link": "https://wrestlebros.io/?utm_source=ssnewsfeed&utm_medium=referral",
 		"active": true
 	}
