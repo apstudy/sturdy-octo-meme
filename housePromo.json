@@ -178,18 +178,6 @@
 	"small": [
 		{
 			"link": [
-				"https://kartbros.io?utm_source=shell_shockers_houseads&utm_medium=referral"
-			],
-			"label": "Kart Contest",
-			"active": false,
-			"weighted": true,
-			"imageExt": ".png",
-			"id": "mwji3eerg",
-			"hideOnCG": true,
-			"linksTo": "link"
-		},
-		{
-			"link": [
 				"https://bizarrecade.com?utm_source=shell_shockers_houseads&utm_medium=referral"
 			],
 			"label": "Bizarrecade",
@@ -197,6 +185,18 @@
 			"weighted": true,
 			"imageExt": ".png",
 			"id": "mwpdm0xgh",
+			"hideOnCG": true,
+			"linksTo": "link"
+		},
+		{
+			"link": [
+				"https://kartbros.io?utm_source=shell_shockers_houseads&utm_medium=referral"
+			],
+			"label": "Kart Contest",
+			"active": false,
+			"weighted": true,
+			"imageExt": ".png",
+			"id": "mwji3eerg",
 			"hideOnCG": true,
 			"linksTo": "link"
 		},
@@ -385,6 +385,18 @@
 			"label": "Wrestle Bros",
 			"imageExt": ".png",
 			"id": "lhkqsfa911",
+			"weighted": false,
+			"hideOnCG": false,
+			"linksTo": "link"
+		},
+		{
+			"link": [
+				"https://bluewizard.us8.list-manage.com/subscribe?u=69e35628ce4b0325d0dc28e0e&id=9a2cea650b"
+			],
+			"label": "New Yolker",
+			"active": true,
+			"imageExt": ".webp",
+			"id": "mxxkdfnpi",
 			"weighted": false,
 			"hideOnCG": false,
 			"linksTo": "link"
