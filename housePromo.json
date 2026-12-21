@@ -181,7 +181,7 @@
 				"https://kartbros.io?utm_source=shell_shockers_houseads&utm_medium=referral"
 			],
 			"label": "Kart Contest",
-			"active": true,
+			"active": false,
 			"weighted": true,
 			"imageExt": ".png",
 			"id": "mwji3eerg",
