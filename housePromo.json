@@ -193,7 +193,7 @@
 				"https://bluewizard.us8.list-manage.com/subscribe?u=69e35628ce4b0325d0dc28e0e&id=9a2cea650b"
 			],
 			"label": "New Yolker",
-			"active": true,
+			"active": false,
 			"imageExt": ".webp",
 			"id": "mxxkdfnpi",
 			"weighted": true,
@@ -217,7 +217,7 @@
 				"https://bikebros.io/?utm_source=shell_shockers&utm_medium=referral"
 			],
 			"active": false,
-			"weighted": false,
+			"weighted": true,
 			"hideOnCG": true,
 			"label": "Bike Bros",
 			"imageExt": ".png",
@@ -299,7 +299,7 @@
 			"linksTo": "link"
 		},
 		{
-			"active": false,
+			"active": true,
 			"linksToVipStore": "1",
 			"imageExt": ".png",
 			"label": "VIP",
